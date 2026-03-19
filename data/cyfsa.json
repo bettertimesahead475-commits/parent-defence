@@ -1,0 +1,834 @@
+{
+  "meta": {
+    "title": "Child, Youth and Family Services Act, 2017",
+    "shortTitle": "CYFSA",
+    "citation": "S.O. 2017, c. 14, Sched. 1",
+    "jurisdiction": "Ontario, Canada",
+    "effectiveDate": "2018-04-30",
+    "lastAmended": "2024-01-01",
+    "source": "Ontario e-Laws",
+    "disclaimer": "This is legal information, not legal advice. Always consult a qualified family law attorney.",
+    "version": "1.0.0"
+  },
+  "purposes": {
+    "section": "1",
+    "paramount": "The paramount purpose of this Act is to promote the best interests, protection and well-being of children.",
+    "otherPurposes": [
+      {
+        "id": "1a",
+        "text": "To recognize that the primary responsibility for a child's care and upbringing rests with the child's parents and that this responsibility should be respected and supported"
+      },
+      {
+        "id": "1b",
+        "text": "To recognize the importance of Indigenous cultures and communities and to support children and young persons to maintain and strengthen connections to their culture, heritage and community"
+      },
+      {
+        "id": "1c",
+        "text": "To recognize that the child's and young person's relationships with relatives and other important people should be preserved or supported when it is in the child's or young person's best interests to do so"
+      },
+      {
+        "id": "1d",
+        "text": "To provide early intervention services to families so that children and young persons can be supported to live within their families and communities"
+      },
+      {
+        "id": "1e",
+        "text": "To ensure that decisions affecting children and young persons are made in a timely manner"
+      }
+    ]
+  },
+  "bestInterests": {
+    "section": "74",
+    "title": "Best Interests of Child",
+    "factors": [
+      {
+        "id": "74.2.1",
+        "factor": "The child's physical, mental and emotional needs, and the appropriate care or treatment to meet those needs"
+      },
+      {
+        "id": "74.2.2",
+        "factor": "The child's physical, mental and emotional level of development"
+      },
+      {
+        "id": "74.2.3",
+        "factor": "The child's race, ancestry, place of origin, colour, ethnic origin, citizenship, family diversity, disability, creed, sex, sexual orientation, gender identity and gender expression"
+      },
+      {
+        "id": "74.2.4",
+        "factor": "The child's cultural and linguistic heritage"
+      },
+      {
+        "id": "74.2.5",
+        "factor": "The importance for the child's development of a positive relationship with a parent and a secure place as a member of a family"
+      },
+      {
+        "id": "74.2.6",
+        "factor": "The child's relationships and emotional ties to a parent, sibling, relative, other member of the child's extended family or member of the child's community"
+      },
+      {
+        "id": "74.2.7",
+        "factor": "The importance of continuity in the child's care and the possible effect on the child of disruption of that continuity"
+      },
+      {
+        "id": "74.2.8",
+        "factor": "The merits of a plan for the child's care proposed by a society, including a proposal that the child be placed for adoption or adopted, compared with the merits of the child remaining with or returning to a parent"
+      },
+      {
+        "id": "74.2.9",
+        "factor": "The child's views and wishes, given due weight in accordance with the child's age and maturity"
+      },
+      {
+        "id": "74.2.10",
+        "factor": "The effects on the child of delay in the disposition of the case"
+      },
+      {
+        "id": "74.2.11",
+        "factor": "The risk that the child may suffer harm through being removed from, kept away from, returned to or allowed to remain in the care of a parent"
+      },
+      {
+        "id": "74.2.12",
+        "factor": "The degree of risk, if any, that justified the finding that the child is in need of protection"
+      },
+      {
+        "id": "74.2.13",
+        "factor": "Any other relevant circumstance"
+      }
+    ],
+    "additionalConsiderations": {
+      "indigenousChild": {
+        "section": "74.3",
+        "text": "If the child is an Indigenous child, the following additional factors shall be considered: (a) the importance of preserving the child's cultural identity and connection to community; (b) the importance of the child's maintaining a significant relationship with persons who are important to the child; (c) the views of the child's extended family members"
+      }
+    }
+  },
+  "childInNeedOfProtection": {
+    "section": "74",
+    "title": "When Child in Need of Protection",
+    "sectionNumber": "74(2)",
+    "introduction": "A child is in need of protection where:",
+    "grounds": [
+      {
+        "id": "a",
+        "ground": "Physical harm by parent",
+        "fullText": "The child has suffered physical harm inflicted by the person having charge of the child or caused by or resulting from that person's failure to adequately care for, provide for, supervise or protect the child, or pattern of neglect in caring for, providing for, supervising or protecting the child",
+        "category": "physical",
+        "keyElements": ["physical harm", "inflicted by caregiver", "failure to care", "pattern of neglect"]
+      },
+      {
+        "id": "b",
+        "ground": "Risk of physical harm",
+        "fullText": "There is a risk that the child is likely to suffer physical harm inflicted by the person having charge of the child or caused by or resulting from that person's failure to adequately care for, provide for, supervise or protect the child, or pattern of neglect in caring for, providing for, supervising or protecting the child",
+        "category": "physical",
+        "keyElements": ["risk", "likely to suffer", "physical harm"]
+      },
+      {
+        "id": "c",
+        "ground": "Sexual abuse by parent",
+        "fullText": "The child has been sexually abused or sexually exploited by the person having charge of the child or by another person where the person having charge of the child knows or should know of the possibility of sexual abuse or sexual exploitation and fails to protect the child",
+        "category": "sexual",
+        "keyElements": ["sexual abuse", "sexual exploitation", "failure to protect"]
+      },
+      {
+        "id": "d",
+        "ground": "Risk of sexual abuse",
+        "fullText": "There is a risk that the child is likely to be sexually abused or sexually exploited as described in clause (c)",
+        "category": "sexual",
+        "keyElements": ["risk", "likely", "sexual abuse"]
+      },
+      {
+        "id": "e",
+        "ground": "Medical treatment needed",
+        "fullText": "The child requires treatment to cure, prevent or alleviate physical harm or suffering and the child's parent or the person having charge of the child does not provide the treatment or access to the treatment, or, where the child is incapable of consenting to the treatment, refuses or is unavailable or unable to consent to, the treatment",
+        "category": "medical",
+        "keyElements": ["medical treatment", "refusal", "unavailable to consent"]
+      },
+      {
+        "id": "f",
+        "ground": "Emotional harm by parent",
+        "fullText": "The child has suffered emotional harm, demonstrated by serious anxiety, depression, withdrawal, self-destructive or aggressive behaviour, or delayed development and there are reasonable grounds to believe that the emotional harm suffered by the child results from the actions, failure to act or pattern of neglect on the part of the child's parent or the person having charge of the child",
+        "category": "emotional",
+        "keyElements": ["emotional harm", "anxiety", "depression", "withdrawal", "self-destructive", "aggressive", "delayed development"]
+      },
+      {
+        "id": "f.1",
+        "ground": "Risk of emotional harm",
+        "fullText": "The child has suffered emotional harm of the kind described in clause (f) and the child's parent or the person having charge of the child does not provide services or treatment, or access to services or treatment, or, where the child is incapable of consenting to treatment, refuses or is unavailable or unable to consent to, treatment to remedy or alleviate the harm",
+        "category": "emotional",
+        "keyElements": ["emotional harm", "no treatment provided", "refusal of treatment"]
+      },
+      {
+        "id": "g",
+        "ground": "Risk of emotional harm from conduct",
+        "fullText": "There is a risk that the child is likely to suffer emotional harm of the kind described in clause (f) resulting from the actions, failure to act or pattern of neglect on the part of the child's parent or the person having charge of the child",
+        "category": "emotional",
+        "keyElements": ["risk", "emotional harm", "actions or neglect"]
+      },
+      {
+        "id": "g.1",
+        "ground": "Risk due to lack of treatment",
+        "fullText": "There is a risk that the child is likely to suffer emotional harm of the kind described in clause (f) and the child's parent or the person having charge of the child does not provide services or treatment, or access to services or treatment, or, where the child is incapable of consenting to treatment, refuses or is unavailable or unable to consent to, treatment to prevent the harm",
+        "category": "emotional",
+        "keyElements": ["risk", "emotional harm", "no treatment"]
+      },
+      {
+        "id": "h",
+        "ground": "Abandoned",
+        "fullText": "The child has been abandoned or the child's only parent is deceased and the child has not been placed or is not being cared for by a suitable person who is willing to assume responsibility for the child's care",
+        "category": "abandonment",
+        "keyElements": ["abandoned", "parent deceased", "no suitable care"]
+      },
+      {
+        "id": "i",
+        "ground": "Under 12 and charged with offence",
+        "fullText": "The child is less than 12 years old and has killed or seriously injured another person or caused serious damage to another person's property, services or treatment are necessary to prevent a recurrence, and the child's parent or the person having charge of the child does not provide the services or treatment, or access to the services or treatment, or, where the child is incapable of consenting to treatment, refuses or is unavailable or unable to consent to, the treatment",
+        "category": "behavioural",
+        "keyElements": ["under 12", "serious harm to others", "no treatment"]
+      },
+      {
+        "id": "j",
+        "ground": "Under 12 - risk of repeat",
+        "fullText": "The child is less than 12 years old and has on more than one occasion injured another person or caused loss or damage to another person's property, with the encouragement of the person having charge of the child or because of that person's failure or inability to supervise the child adequately",
+        "category": "behavioural",
+        "keyElements": ["under 12", "repeated harm", "failure to supervise"]
+      },
+      {
+        "id": "k",
+        "ground": "Parent unable to care",
+        "fullText": "The child's parent has died or is unavailable to exercise custodial rights over the child and has not made adequate provision for the child's care and custody, or the child is in a residential placement and the parent refuses or is unable or unwilling to resume the child's care and custody",
+        "category": "care",
+        "keyElements": ["parent unavailable", "no adequate provision", "refusal to resume care"]
+      },
+      {
+        "id": "l",
+        "ground": "Parent unable to provide consent",
+        "fullText": "The child is less than 12 years old and the child's parent is unable to care for the child and the child is brought before the court with the parent's consent and, where the child is 12 years of age or older, the child's consent, to be dealt with under this Part",
+        "category": "care",
+        "keyElements": ["under 12", "parent unable to care", "consent given"]
+      },
+      {
+        "id": "m",
+        "ground": "Child under 16 without care",
+        "fullText": "The child is 16 or 17 years of age, is living apart from the child's parents, has no legal means of support, and has no adequate provision for the child's care and supervision",
+        "category": "care",
+        "keyElements": ["16 or 17", "living apart", "no support"]
+      }
+    ],
+    "importantNote": "Grounds alone are NOT sufficient for removal. The court must also consider whether there are less intrusive alternatives under s. 74(3)."
+  },
+  "leastRestrictiveAlternative": {
+    "section": "74(3)",
+    "title": "Least Restrictive Course of Action",
+    "text": "A court shall not make an order removing the child from the care of the person who had charge of him or her immediately before intervention under this Part unless the court is satisfied that alternatives to removal that are available and appropriate in the circumstances have been considered.",
+    "principle": "The court must consider whether there are alternatives to removing the child that would adequately protect the child.",
+    "defenseStrategy": "Always argue that less intrusive measures (supervision order, society support, family placement) would adequately protect the child."
+  },
+  "twoPartTest": {
+    "title": "The Two-Part Test for Protection Finding",
+    "description": "Courts must apply a two-part test before making a protection finding",
+    "part1": {
+      "title": "Grounds",
+      "question": "Has the Society proven on a balance of probabilities that one or more grounds under s. 74(2) exist?",
+      "burden": "The burden is on the Children's Aid Society to prove the grounds.",
+      "standard": "Balance of probabilities (more likely than not)"
+    },
+    "part2": {
+      "title": "Less Intrusive Alternatives",
+      "question": "Are there less intrusive alternatives that would adequately protect the child?",
+      "consideration": "The court must consider whether services, supervision, or other supports could address the protection concerns without removal.",
+      "examples": [
+        "Voluntary services agreement",
+        "Supervision order while child remains with parent",
+        "Placement with extended family member",
+        "Community supports and monitoring"
+      ]
+    },
+    "caselaw": {
+      "primary": "Catholic Children's Aid Society of Toronto v. S.T., 2022 ONCA 40",
+      "principle": "The court must be satisfied that removal is necessary and that less intrusive alternatives have been considered and found inadequate."
+    }
+  },
+  "orders": {
+    "section": "101-116",
+    "title": "Court Orders Available",
+    "types": [
+      {
+        "id": "supervision",
+        "name": "Supervision Order",
+        "section": "101(1)1",
+        "description": "Child remains with or is returned to the parent, under the supervision of the society for a specified period",
+        "maxDuration": "12 months",
+        "keyPoints": [
+          "Least intrusive order",
+          "Child stays with parent",
+          "Society provides oversight",
+          "Can include conditions"
+        ]
+      },
+      {
+        "id": "societyCare",
+        "name": "Society Care (Temporary)",
+        "section": "101(1)2",
+        "description": "Child is placed in the care of the society for a specified period",
+        "maxDuration": "12 months initially",
+        "keyPoints": [
+          "Child removed from parent",
+          "Temporary placement",
+          "Goal is reunification",
+          "Access visits ordered"
+        ]
+      },
+      {
+        "id": "extendedSocietyCare",
+        "name": "Extended Society Care",
+        "section": "101(1)3",
+        "description": "Child is placed in extended society care until the order is terminated",
+        "implications": [
+          "Previously called 'Crown wardship'",
+          "No automatic termination date",
+          "Society becomes legal guardian",
+          "Can lead to adoption"
+        ],
+        "keyPoints": [
+          "Most intrusive order",
+          "Parental rights significantly affected",
+          "Child may be placed for adoption",
+          "Access may be terminated"
+        ]
+      }
+    ],
+    "timeLimits": {
+      "section": "122",
+      "title": "Maximum Time in Care",
+      "rules": [
+        {
+          "childAge": "Under 6 years",
+          "maxTime": "12 months cumulative",
+          "description": "Child under 6 cannot be in society care for more than 12 months total"
+        },
+        {
+          "childAge": "6 years or older",
+          "maxTime": "24 months cumulative",
+          "description": "Child 6 or older cannot be in society care for more than 24 months total"
+        }
+      ],
+      "note": "These are cumulative limits - all time in care is counted together"
+    }
+  },
+  "access": {
+    "section": "104-109",
+    "title": "Access (Visitation) Rights",
+    "principle": "Access is a right of the child, not the parent",
+    "provisions": [
+      {
+        "section": "104(1)",
+        "text": "The court may make an order granting access to the child",
+        "conditions": "When making an interim society care, society care, or extended society care order"
+      },
+      {
+        "section": "104(2)",
+        "text": "Access shall be in the child's best interests",
+        "consideration": "The court shall consider whether access is beneficial to the child"
+      }
+    ],
+    "types": [
+      {
+        "type": "Reasonable Access",
+        "description": "Parties determine schedule",
+        "flexibility": "High"
+      },
+      {
+        "type": "Specified Access",
+        "description": "Court sets specific times and conditions",
+        "flexibility": "Low"
+      },
+      {
+        "type": "Supervised Access",
+        "description": "Visits must be supervised by society or designated person",
+        "conditions": "When there are safety concerns"
+      },
+      {
+        "type": "No Access",
+        "description": "Access denied entirely",
+        "conditions": "When access would be harmful to child"
+      }
+    ],
+    "defensePoints": [
+      "Consistent access promotes attachment",
+      "Positive visits support reunification",
+      "Children benefit from maintaining relationships",
+      "Document all positive interactions during access"
+    ]
+  },
+  "procedures": {
+    "apprehension": {
+      "section": "81-83",
+      "title": "Apprehension Without Warrant",
+      "conditions": [
+        {
+          "section": "81(1)",
+          "text": "A child protection worker may, without a warrant, apprehend a child if, in the worker's opinion, there are reasonable and probable grounds to believe that the child is in need of protection and there would be a substantial risk to the child's health or safety during the time necessary to obtain a warrant"
+        }
+      ],
+      "requirements": [
+        "Reasonable and probable grounds to believe child in need of protection",
+        "Substantial risk during time to get warrant",
+        "Must be brought before court within 5 days"
+      ],
+      "defensePoints": [
+        "Challenge whether grounds actually existed",
+        "Question if time to get warrant would have created substantial risk",
+        "Examine if less intrusive options were considered"
+      ]
+    },
+    "hearings": {
+      "firstAppearance": {
+        "title": "First Appearance",
+        "timing": "Within 5 days of apprehension",
+        "purpose": "Determine interim custody pending full hearing",
+        "options": [
+          "Child returned to parent",
+          "Child placed with relative/family friend",
+          "Child remains in society care",
+          "Supervision order"
+        ]
+      },
+      "temporaryCareHearing": {
+        "title": "Temporary Care and Custody Hearing",
+        "timing": "Usually within 2-3 months",
+        "purpose": "Determine interim care while protection application proceeds"
+      },
+      "protectionHearing": {
+        "title": "Protection Hearing (Trial)",
+        "timing": "Usually 6-12 months from apprehension",
+        "purpose": "Determine if child is in need of protection and what order to make"
+      },
+      "dispositionHearing": {
+        "title": "Disposition Hearing",
+        "timing": "After protection finding, or combined with protection hearing",
+        "purpose": "Determine appropriate order (supervision, society care, extended society care)"
+      },
+      "statusReview": {
+        "section": "113-116",
+        "title": "Status Review",
+        "timing": "Before expiry of current order or upon application",
+        "purpose": "Review whether current order should continue, vary, or terminate"
+      }
+    }
+  },
+  "forms": {
+    "title": "Ontario Court Forms for CYFSA Matters",
+    "courtBranch": "Ontario Court of Justice - Family Court",
+    "commonForms": [
+      {
+        "number": "8",
+        "name": "Application (General)",
+        "use": "To start a protection application"
+      },
+      {
+        "number": "8B",
+        "name": "Application (Child Protection)",
+        "use": "Specific form for child protection matters"
+      },
+      {
+        "number": "8B.1",
+        "name": "Application (Status Review)",
+        "use": "To request status review of existing order"
+      },
+      {
+        "number": "8B.2",
+        "name": "Application (Secure Treatment)",
+        "use": "Application for secure treatment order"
+      },
+      {
+        "number": "10",
+        "name": "Answer",
+        "use": "To respond to a protection application"
+      },
+      {
+        "number": "10A",
+        "name": "Reply",
+        "use": "To reply to an Answer"
+      },
+      {
+        "number": "14A",
+        "name": "Affidavit (General)",
+        "use": "Sworn statement of facts"
+      },
+      {
+        "number": "14B",
+        "name": "Motion Form",
+        "use": "To bring a motion in the proceeding"
+      },
+      {
+        "number": "23",
+        "name": "Summons to Witness",
+        "use": "To require witness attendance at hearing"
+      },
+      {
+        "number": "33B",
+        "name": "Answer to Protection Application",
+        "use": "Specific answer form for protection matters"
+      },
+      {
+        "number": "33E",
+        "name": "Child's Consent to Secure Treatment",
+        "use": "For child 12+ consenting to secure treatment"
+      }
+    ],
+    "filingInfo": {
+      "location": "File at Ontario Court of Justice - Family Court in the jurisdiction where the child resides",
+      "fees": "No filing fees for CYFSA protection matters",
+      "copies": "File original plus copies for each party"
+    }
+  },
+  "rights": {
+    "parentalRights": {
+      "title": "Rights of Parents in CYFSA Proceedings",
+      "rights": [
+        {
+          "right": "Notice",
+          "description": "Right to receive notice of all proceedings",
+          "section": "79"
+        },
+        {
+          "right": "Legal Representation",
+          "description": "Right to retain and instruct legal counsel",
+          "support": "May qualify for Legal Aid Ontario certificate"
+        },
+        {
+          "right": "Participate",
+          "description": "Right to attend all hearings and present evidence"
+        },
+        {
+          "right": "Cross-Examine",
+          "description": "Right to cross-examine society witnesses"
+        },
+        {
+          "right": "Access",
+          "description": "Right to apply for access to child while in care"
+        },
+        {
+          "right": "Appeal",
+          "description": "Right to appeal court decisions"
+        },
+        {
+          "right": "Status Review",
+          "description": "Right to apply for status review after 6 months"
+        },
+        {
+          "right": "Disclosure",
+          "description": "Right to receive all relevant documents from the society"
+        }
+      ]
+    },
+    "childRights": {
+      "title": "Rights of Children in CYFSA Proceedings",
+      "rights": [
+        {
+          "right": "Legal Representation",
+          "description": "Child may have own lawyer appointed (Office of the Children's Lawyer)",
+          "section": "78"
+        },
+        {
+          "right": "Views and Wishes",
+          "description": "Child's views must be considered according to age and maturity",
+          "section": "74(2)9"
+        },
+        {
+          "right": "Participation",
+          "description": "Right to participate in proceedings appropriate to age"
+        },
+        {
+          "right": "Cultural Identity",
+          "description": "Right to maintain cultural, linguistic and religious heritage"
+        },
+        {
+          "right": "Sibling Access",
+          "description": "Right to maintain relationships with siblings"
+        }
+      ]
+    },
+    "charterRights": {
+      "title": "Applicable Charter Rights",
+      "rights": [
+        {
+          "section": "7",
+          "right": "Life, Liberty and Security of the Person",
+          "application": "Parents have constitutional right to raise children; state intervention must be in accordance with principles of fundamental justice"
+        },
+        {
+          "section": "8",
+          "right": "Unreasonable Search and Seizure",
+          "application": "Apprehension of children must not be arbitrary; requires reasonable grounds"
+        },
+        {
+          "section": "15",
+          "right": "Equality Rights",
+          "application": "Protection from discrimination in CAS dealings"
+        }
+      ],
+      "keyCase": {
+        "name": "New Brunswick (Minister of Health and Community Services) v. G.(J.)",
+        "citation": "[1999] 3 SCR 46",
+        "principle": "Parents have constitutional right to legal representation in child protection matters where substantial interests at stake"
+      }
+    }
+  },
+  "indigenousProvisions": {
+    "section": "Part II",
+    "title": "Indigenous Children and Youth",
+    "keyProvisions": [
+      {
+        "section": "18",
+        "title": "Best Interests - Indigenous Child",
+        "text": "Additional factors must be considered including the importance of preserving cultural identity and connections to community"
+      },
+      {
+        "section": "72",
+        "title": "Notice to Band or Indigenous Community",
+        "text": "Society must give notice to band or Indigenous community when Indigenous child may be in need of protection"
+      },
+      {
+        "section": "73",
+        "title": "Participation Rights",
+        "text": "Band or Indigenous community representative may participate in proceedings"
+      }
+    ],
+    "placementPriority": {
+      "title": "Placement Preferences for Indigenous Children",
+      "order": [
+        "Extended family member",
+        "Member of child's band or Indigenous community",
+        "Another Indigenous family",
+        "Non-Indigenous family (last resort)"
+      ]
+    },
+    "federalLaw": {
+      "name": "An Act respecting First Nations, Inuit and Métis children, youth and families",
+      "citation": "S.C. 2019, c. 24",
+      "note": "Federal legislation that affirms inherent Indigenous jurisdiction over child welfare and sets national standards"
+    }
+  },
+  "defenseStrategies": {
+    "title": "Common Defense Strategies",
+    "strategies": [
+      {
+        "name": "Challenge the Grounds",
+        "description": "Society must prove grounds on balance of probabilities. Challenge the evidence supporting each alleged ground.",
+        "tactics": [
+          "Cross-examine society workers on observations",
+          "Present contradicting evidence",
+          "Show context for incidents",
+          "Challenge credibility of sources"
+        ]
+      },
+      {
+        "name": "Less Intrusive Alternatives",
+        "description": "Even if grounds exist, argue that less intrusive measures would adequately protect the child.",
+        "tactics": [
+          "Propose supervision order instead of removal",
+          "Identify family members who can assist",
+          "Show engagement with voluntary services",
+          "Present safety plan"
+        ]
+      },
+      {
+        "name": "Demonstrate Change",
+        "description": "Show that circumstances have changed since apprehension.",
+        "tactics": [
+          "Complete parenting programs",
+          "Attend counselling",
+          "Maintain stable housing",
+          "Show clean drug tests if applicable",
+          "Document positive access visits"
+        ]
+      },
+      {
+        "name": "Best Interests Argument",
+        "description": "Argue that returning child serves their best interests.",
+        "tactics": [
+          "Emphasize parent-child bond",
+          "Show child's wishes (if age-appropriate)",
+          "Present cultural connection arguments",
+          "Document child's challenges in care"
+        ]
+      },
+      {
+        "name": "Procedural Challenges",
+        "description": "Challenge society's compliance with procedural requirements.",
+        "tactics": [
+          "Review notice requirements",
+          "Check time limits",
+          "Ensure disclosure complete",
+          "Challenge warrant requirements"
+        ]
+      }
+    ]
+  },
+  "keyTerms": {
+    "title": "Important Definitions",
+    "terms": [
+      {
+        "term": "Child",
+        "definition": "A person under 18 years of age",
+        "section": "2"
+      },
+      {
+        "term": "Society",
+        "definition": "Children's Aid Society approved under the Act",
+        "commonNames": ["CAS", "Children's Aid", "Family and Children's Services"]
+      },
+      {
+        "term": "Parent",
+        "definition": "Includes birth parent, adoptive parent, and in some cases, person who has demonstrated a settled intention to treat the child as a child of their family",
+        "section": "2"
+      },
+      {
+        "term": "Extended Family",
+        "definition": "Persons to whom the child is related by blood, through a legal parent, or through adoption",
+        "section": "2"
+      },
+      {
+        "term": "Plan of Care",
+        "definition": "Written plan developed by society for a child in care, reviewed at least every 6 months",
+        "section": "89"
+      },
+      {
+        "term": "Kinship Care",
+        "definition": "Placement with a relative or person with close connection to child",
+        "preference": "Preferred over foster care when safe"
+      },
+      {
+        "term": "Customary Care",
+        "definition": "Care of an Indigenous child by persons who are not the child's parents, according to the custom of the child's band or Indigenous community"
+      }
+    ]
+  },
+  "resources": {
+    "title": "Important Resources",
+    "legal": [
+      {
+        "name": "Legal Aid Ontario",
+        "phone": "1-800-668-8258",
+        "website": "https://www.legalaid.on.ca",
+        "description": "May provide certificate for legal representation"
+      },
+      {
+        "name": "Law Society Referral Service",
+        "phone": "1-800-268-8326",
+        "description": "Free 30-minute consultation with a lawyer"
+      },
+      {
+        "name": "Office of the Children's Lawyer",
+        "phone": "416-314-8000",
+        "description": "Represents children in CYFSA matters"
+      },
+      {
+        "name": "Duty Counsel",
+        "description": "Free legal advice available at courthouse on court dates"
+      }
+    ],
+    "advocacy": [
+      {
+        "name": "Ontario Ombudsman",
+        "phone": "1-800-263-1830",
+        "website": "https://www.ombudsman.on.ca",
+        "description": "Investigates complaints about CAS"
+      },
+      {
+        "name": "Ontario Human Rights Commission",
+        "phone": "1-800-387-9080",
+        "description": "If discrimination is involved"
+      }
+    ],
+    "support": [
+      {
+        "name": "Parent Resources",
+        "description": "Ask court or Legal Aid about parent support groups in your area"
+      },
+      {
+        "name": "Family Court Support Worker",
+        "description": "Available at many courthouses to provide support and information"
+      }
+    ]
+  },
+  "caselaw": {
+    "title": "Key CYFSA Case Law",
+    "cases": [
+      {
+        "name": "Catholic Children's Aid Society of Toronto v. S.T.",
+        "citation": "2022 ONCA 40",
+        "principle": "Confirms the two-part test: grounds must be proven AND less intrusive alternatives must be considered",
+        "importance": "Essential case for understanding protection test"
+      },
+      {
+        "name": "Children's Aid Society of Toronto v. R.D.",
+        "citation": "2020 ONCJ 680",
+        "principle": "Court must consider all best interests factors; removal is last resort",
+        "importance": "Emphasizes least restrictive alternative"
+      },
+      {
+        "name": "New Brunswick v. G.(J.)",
+        "citation": "[1999] 3 SCR 46",
+        "principle": "Parents have constitutional right to state-funded counsel when liberty at stake",
+        "importance": "Foundation for Legal Aid in CYFSA cases"
+      },
+      {
+        "name": "Winnipeg Child and Family Services v. K.L.W.",
+        "citation": "[2000] 2 SCR 519",
+        "principle": "Apprehension must meet constitutional standards; Charter s.7 applies",
+        "importance": "Constitutional framework for child protection"
+      },
+      {
+        "name": "Children's Aid Society of Algoma v. C.S.",
+        "citation": "2019 ONCJ 537",
+        "principle": "Society must provide meaningful access to support reunification goals",
+        "importance": "Access rights of parents"
+      }
+    ]
+  },
+  "timeline": {
+    "title": "Critical Timelines in CYFSA Matters",
+    "events": [
+      {
+        "event": "First Court Appearance",
+        "deadline": "Within 5 days of apprehension",
+        "section": "88",
+        "note": "Does not include holidays"
+      },
+      {
+        "event": "Temporary Care Hearing",
+        "deadline": "Usually 2-3 months",
+        "note": "Court sets date at first appearance"
+      },
+      {
+        "event": "Protection Application",
+        "deadline": "Within 45 days of apprehension",
+        "section": "88.1",
+        "note": "Society must file application"
+      },
+      {
+        "event": "Status Review Application",
+        "deadline": "Can apply after 6 months",
+        "section": "113",
+        "note": "Parent can apply to vary or terminate order"
+      },
+      {
+        "event": "Maximum Time in Care (Under 6)",
+        "deadline": "12 months cumulative",
+        "section": "122",
+        "note": "After this, must return child or seek extended society care"
+      },
+      {
+        "event": "Maximum Time in Care (6+)",
+        "deadline": "24 months cumulative",
+        "section": "122",
+        "note": "After this, must return child or seek extended society care"
+      },
+      {
+        "event": "Appeal Deadline",
+        "deadline": "30 days from order",
+        "note": "Appeal to Superior Court of Justice"
+      }
+    ]
+  }
+}
